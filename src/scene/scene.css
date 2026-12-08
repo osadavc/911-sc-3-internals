@@ -1,0 +1,122 @@
+.fx-host {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #f4f2f3;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.fx-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif);
+  color: #161618;
+}
+
+.fx-overlay svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* A small dark pill that follows the pointer. */
+.fx-tag {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: #161618;
+  color: #fff;
+  font-size: 12px;
+  line-height: 18px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 110ms ease;
+}
+
+.fx-tag span {
+  margin-left: 8px;
+  color: rgb(255 255 255 / 0.56);
+}
+
+.fx-tag span:empty { display: none; }
+
+.fx-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 12px;
+  line-height: 18px;
+  white-space: nowrap;
+  color: #161618;
+  /* Invisible on the page, legible where a column has to cross the model. */
+  padding: 0 5px;
+  border-radius: 5px;
+  background: rgb(244 242 243 / 0.86);
+  transition: opacity 180ms ease;
+}
+
+/* Said when a small part is shown larger than it is. */
+.fx-note {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 11px;
+  line-height: 13px;
+  white-space: nowrap;
+  color: #6f6d75;
+  opacity: 0;
+}
+
+/* Leader lines and their dots fade with their labels. */
+.fx-overlay svg > path,
+.fx-overlay svg > circle {
+  transition: opacity 180ms ease;
+}
+
+.fx-title {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgb(22 22 24 / 0.1);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15px;
+  white-space: nowrap;
+  color: #161618;
+}
+
+/* A part's name under its cluster on the flat lay; set in layout.ts. */
+.fx-caption {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 11px;
+  line-height: 13px;
+  text-align: center;
+  color: #4d4b53;
+  white-space: pre;
+}
+
+/* The chosen or hovered one. */
+.fx-caption.on {
+  color: #d3100b;
+}
+
+@media (max-width: 600px) {
+  .fx-label { font-size: 11px; }
+  .fx-title { font-size: 10.5px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-tag, .fx-label, .fx-overlay svg > path, .fx-overlay svg > circle { transition: none; }
+}
