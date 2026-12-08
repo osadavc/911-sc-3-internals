@@ -1,0 +1,21 @@
+{
+ "engine": [
+  0,
+  3.8,
+  15.41
+ ],
+ "wheelY": 3.18,
+ "frontAxle": -11.36,
+ "rearAxle": 11.36,
+ "tyreRadius": 3.19,
+ "lidHinge": [
+  0,
+  9.357,
+  14.92
+ ],
+ "length": 42.91,
+ "width": 16.52,
+ "height": 13.2,
+ "nose": -20.68,
+ "tail": 22.23
+}
