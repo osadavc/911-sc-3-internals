@@ -1,0 +1,373 @@
+{
+ "BORE": 95.0,
+ "STROKE": 70.4,
+ "CRANK_R": 35.2,
+ "ROD_L": 127.8,
+ "PIN_X_TDC": 163.0,
+ "MAIN_JOURNAL_R": 30.0,
+ "CRANKPIN_R": 26.5,
+ "CRANKPIN_HALF_Z": 13.0,
+ "WEB_Z": [
+  13.0,
+  31.0
+ ],
+ "MAIN_Z": [
+  31.0,
+  55.0
+ ],
+ "COUNTERWEIGHT_R_MAX": 60.0,
+ "ROD_BIG_BORE_R": 28.3,
+ "ROD_BIG_OUTER_R": 36.0,
+ "ROD_BIG_HALF_Z": 12.0,
+ "ROD_SMALL_OUTER_R": 16.5,
+ "ROD_SMALL_HALF_Z": 14.0,
+ "ROD_BOLT_Y": 34.0,
+ "ROD_BOLT_R": 4.5,
+ "ROD_SPLIT_X": 35.2,
+ "MAIN_BEARING_OUTER_R": 32.8,
+ "MAIN_BEARING_Z": 42.0,
+ "MAIN_BEARING_W": 18.0,
+ "ROD_BEARING_W": 20.0,
+ "WRIST_PIN_R": 11.0,
+ "WRIST_PIN_BORE_R": 7.0,
+ "WRIST_PIN_HALF_Z": 36.0,
+ "CIRCLIP_Z": 37.2,
+ "SMALL_BUSH_OUTER_R": 13.0,
+ "COMP_HEIGHT": 34.0,
+ "CROWN_X": 197.0,
+ "DOME_H": 10.0,
+ "DOME_BASE_R": 42.0,
+ "SKIRT_BOTTOM_X": 135.0,
+ "PISTON_R": 47.3,
+ "PIN_BOSS_INNER_Z": 15.0,
+ "PIN_BOSS_OUTER_Z": 40.0,
+ "RING_OUTER_R": 47.47,
+ "RING_INNER_R": 43.6,
+ "RING_X": {
+  "ring-top": [
+   190.0,
+   191.5
+  ],
+  "ring-second": [
+   185.0,
+   186.75
+  ],
+  "ring-oil": [
+   178.0,
+   182.0
+  ]
+ },
+ "BORE_R": 47.5,
+ "CASE_DECK_X": 112.0,
+ "CASE_BORE_R": 51.5,
+ "SPIGOT_X": 96.0,
+ "SPIGOT_R": 51.0,
+ "BASE_GASKET_X": [
+  112.0,
+  112.5
+ ],
+ "BARREL_FLANGE_X": [
+  112.5,
+  118.0
+ ],
+ "DECK_X": 198.0,
+ "HEAD_GASKET_X": [
+  197.2,
+  198.0
+ ],
+ "HEAD_GASKET_R": [
+  48.8,
+  52.0
+ ],
+ "BARREL_SLEEVE_R": 53.0,
+ "BARREL_FIN_HALF_Y": 68.0,
+ "FIN_HALF_Z": 58.0,
+ "STUD_YZ": [
+  [
+   43.0,
+   43.0
+  ],
+  [
+   43.0,
+   -43.0
+  ],
+  [
+   -43.0,
+   43.0
+  ],
+  [
+   -43.0,
+   -43.0
+  ]
+ ],
+ "STUD_R": 5.0,
+ "STUD_HOLE_R": 5.7,
+ "STUD_X": [
+  80.0,
+  270.5
+ ],
+ "HEAD_FACE_X": 262.0,
+ "HEAD_WASHER_X": [
+  262.0,
+  264.0
+ ],
+ "HEAD_NUT_X": [
+  264.0,
+  277.0
+ ],
+ "HEAD_NUT_R": 7.8,
+ "HEAD_FIN_HALF_Y": 82.0,
+ "CHAMBER_DEPTH": 26.0,
+ "CHAMBER_SPHERE_R": 56.4,
+ "CHAMBER_SPHERE_X": 167.6,
+ "CHAMBER_MOUTH_R": 49.0,
+ "VALVE_ANGLE_DEG": 28.0,
+ "VALVE_STEM_R": 4.5,
+ "VALVE_LEN": 108.0,
+ "KEEPER_GROOVE_S": [
+  101.0,
+  104.0
+ ],
+ "KEEPER_GROOVE_R": 3.9,
+ "GUIDE_S": [
+  22.0,
+  60.0
+ ],
+ "GUIDE_R": 6.5,
+ "SPRING_SEAT_S": [
+  60.5,
+  62.0
+ ],
+ "SPRING_SEAT_R": 18.0,
+ "SPRING_S": [
+  62.0,
+  100.0
+ ],
+ "RETAINER_S": [
+  100.0,
+  105.0
+ ],
+ "RETAINER_R": 17.0,
+ "SPRINGS": {
+  "outer": {
+   "mean_r": 14.4,
+   "wire_r": 2.0,
+   "coils": 5.5
+  },
+  "inner": {
+   "mean_r": 9.6,
+   "wire_r": 1.45,
+   "coils": 6.5
+  }
+ },
+ "SPRING_CLEARANCE": {
+  "s": [
+   40.0,
+   108.0
+  ],
+  "r": 19.5
+ },
+ "CAM_X": 292.0,
+ "CAM_Y": 0.0,
+ "CAM_BASE_R": 17.0,
+ "CAM_CORE_R": 13.0,
+ "CAM_JOURNAL_R": 23.0,
+ "CAM_JOURNAL_Z": [
+  45.0,
+  55.0
+ ],
+ "CAM_LOBE_W": 14.0,
+ "CAM_Z": [
+  -56.0,
+  56.0
+ ],
+ "ROCKER_SHAFT_R": 9.0,
+ "ROCKER_SHAFT_Z": [
+  -54.0,
+  54.0
+ ],
+ "ROCKER_BOSS_R": 14.0,
+ "ROCKER_PAD_R": 8.0,
+ "SIDES": {
+  "in": {
+   "face": [
+    211.5,
+    23.4,
+    -9.0
+   ],
+   "dir": [
+    0.882947592858927,
+    0.4694715627858908,
+    0.0
+   ],
+   "head_r": 24.5,
+   "pivot": [
+    318.0,
+    40.0
+   ],
+   "contact_deg": 25.0,
+   "lobe_z": -9.0,
+   "lift": 11.4,
+   "open": -1.0,
+   "close": 233.0,
+   "port_exit": [
+    232.0,
+    84.0,
+    -9.0
+   ],
+   "port_r": 19.0,
+   "port_stud_z": [
+    19.0,
+    -37.0
+   ]
+  },
+  "ex": {
+   "face": [
+    210.7,
+    -24.7,
+    9.0
+   ],
+   "dir": [
+    0.882947592858927,
+    -0.4694715627858908,
+    0.0
+   ],
+   "head_r": 20.75,
+   "pivot": [
+    318.0,
+    -40.0
+   ],
+   "contact_deg": -25.0,
+   "lobe_z": 9.0,
+   "lift": 10.3,
+   "open": 497.0,
+   "close": 723.0,
+   "port_exit": [
+    232.0,
+    -84.0,
+    9.0
+   ],
+   "port_r": 17.0,
+   "port_stud_z": [
+    35.0,
+    -17.0
+   ]
+  }
+ },
+ "IGNITION_PHI": 335.0,
+ "PLUG_TIP": [
+  213.5,
+  -2.3,
+  35.6
+ ],
+ "PLUG_DIR": [
+  0.3824,
+  0.8535,
+  0.3539
+ ],
+ "PLUG_LEN": 58.0,
+ "PLUG_BOOT_END": [
+  248.68,
+  76.22,
+  68.16
+ ],
+ "CAMBOX_X": [
+  262.0,
+  338.0
+ ],
+ "CAMBOX_HALF_Y": 80.0,
+ "CAMBOX_HALF_Z": 54.0,
+ "CAMBOX_OPENING": {
+  "x": [
+   268.0,
+   332.0
+  ],
+  "z": [
+   -45.0,
+   45.0
+  ]
+ },
+ "CAM_NUT_POS": [
+  [
+   268.0,
+   28.0,
+   36.0
+  ],
+  [
+   268.0,
+   28.0,
+   -36.0
+  ],
+  [
+   268.0,
+   -28.0,
+   36.0
+  ],
+  [
+   268.0,
+   -28.0,
+   -36.0
+  ]
+ ],
+ "COVER_GASKET_T": 1.0,
+ "COVER_FLANGE_T": 5.0,
+ "COVER_OUTER_Y": 101.0,
+ "COVER_X": [
+  264.0,
+  336.0
+ ],
+ "COVER_NUT_XZ": [
+  [
+   270.0,
+   49.0
+  ],
+  [
+   301.0,
+   49.5
+  ],
+  [
+   330.0,
+   49.0
+  ],
+  [
+   270.0,
+   -49.0
+  ],
+  [
+   301.0,
+   -49.5
+  ],
+  [
+   330.0,
+   -49.0
+  ]
+ ],
+ "derived": {
+  "in": {
+   "tip": [
+    306.85834002876413,
+    74.1029287808762,
+    -9.0
+   ],
+   "follower": [
+    307.40723237962305,
+    7.18451044959189
+   ],
+   "armValve": 35.34179139523916,
+   "armCam": 25.264236676207815
+  },
+  "ex": {
+   "tip": [
+    306.0583400287641,
+    -75.40292878087621,
+    9.0
+   ],
+   "follower": [
+    307.40723237962305,
+    -7.18451044959189
+   ],
+   "armValve": 36.8652005161845,
+   "armCam": 25.264236676207815
+  }
+ }
+}
