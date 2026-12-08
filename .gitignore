@@ -1,0 +1,10 @@
+node_modules/
+dist/
+cad/.venv/
+cad/out/
+cad/car/out/
+__pycache__/
+*.pyc
+*.log
+.env*
+.DS_Store
