@@ -1,0 +1,56 @@
+/* The two pages stacked, the explorer over the car. */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: #f4f2f3;
+}
+
+.page {
+  position: fixed;
+  inset: 0;
+}
+
+.car-page {
+  z-index: 1;
+}
+
+.engine-page {
+  z-index: 2;
+}
+
+/* Out of sight, but still laid out and ready. */
+.page.away {
+  visibility: hidden;
+}
+
+/* While one page turns into the other, only the 3D is shown. */
+.page .ui,
+.page .fx-overlay {
+  transition: opacity 260ms ease;
+}
+
+.page.bare .ui,
+.page.bare .fx-overlay {
+  opacity: 0;
+}
+
+.shield {
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  touch-action: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page .ui,
+  .page .fx-overlay {
+    transition-duration: 0ms;
+  }
+}
