@@ -1,41 +1,24 @@
-# Flat Six
+# 1983 Porsche 911 SC
 
-A 1983 911 SC 3.0 in your browser. Look through the car. Take the engine apart.
+![A red 911 SC with the rear bodywork cut away to show the engine and suspension](docs/911-sc.webp)
 
-![The painted car](docs/car.webp)
+You can take this 911 apart in your browser. The [3.0-litre engine](docs/engine.webp) alone has [989 pieces](docs/flat-lay.webp), including the nine bolts that hold the flywheel to the crankshaft.
 
-## The car
+## Run locally
 
-See it in glass or paint. Open the lid. Lower the engine out. Run it.
-
-![The car with a glass body](docs/glass.webp)
-
-## The engine
-
-989 pieces in nine segments. Pull a segment out. X-ray it, cut it open or run it.
-
-![The engine](docs/engine.webp)
-
-Or lay every piece flat.
-
-![Every engine piece laid flat](docs/flat-lay.webp)
-
-## Run it
-
-You need [Bun](https://bun.sh).
-
-```bash
+```sh
 bun install
 bun run dev
 ```
 
-Then open http://localhost:5191.
+Open [localhost:5191](http://localhost:5191). Press `I` to inspect the engine, then `Space` to watch it run in cutaway.
 
-## Rebuild the models
+<details>
+<summary>Rebuild the models</summary>
 
-The models are already in `public/models`. Rebuild them only after changing the CAD. You need [uv](https://docs.astral.sh/uv/).
+The models are in [`public/models`](public/models). You only need [uv](https://docs.astral.sh/uv/) if you change the [CAD](cad).
 
-```bash
+```sh
 uv venv --python 3.12 cad/.venv
 uv pip install --python cad/.venv -r cad/requirements.txt
 
@@ -46,12 +29,6 @@ bun run engine
 cad/.venv/bin/python cad/car/build.py && bun cad/car/pack.ts
 ```
 
-## Built with
+</details>
 
-build123d for the engine. Python for the car. React and three.js for the app.
-
-## Accuracy
-
-The shapes are approximate. Don't use them for workshop work. The body is the European car. The engine is the US one.
-
-This is an unofficial study. It is not affiliated with Porsche.
+This unofficial model pairs a European body with a US-spec engine. Dimensions are approximate.
